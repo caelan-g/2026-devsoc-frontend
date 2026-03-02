@@ -27,7 +27,7 @@ export default function Home() {
               src={
                 doorState === "open"
                   ? "/images/freeRoomsLogo.png"
-                  : "/images/freeRoomsDoorClosed.png"
+                  : "/images/freeroomsDoorClosed.png"
               }
               alt="Free Rooms Logo"
               width={40}
